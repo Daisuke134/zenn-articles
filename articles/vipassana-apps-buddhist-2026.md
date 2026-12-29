@@ -2,7 +2,7 @@
 title: "ヴィパッサナー瞑想アプリ5選：仏教の一次出典で確かめた選び方（2026年）"
 emoji: "🧘"
 type: "idea"
-topics: ["仏教", "ヴィパッサナー", "瞑想", "マインドフルネス"]
+topics: ["buddhism", "vipassana", "meditation", "mindfulness"]
 published: true
 ---
 
